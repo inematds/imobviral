@@ -13,7 +13,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-fam
 #grade{position:absolute;inset:0;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:60px 60px}
 #vinheta{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,12,.92) 0,rgba(5,8,12,.3) 360px,rgba(5,8,12,.35) 880px,rgba(5,8,12,.94) 1080px,rgba(5,8,12,.98) 1920px)}
 #topo{position:absolute;left:44px;right:44px;top:34px;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-#marca{align-self:stretch;font:900 84px/1 Inter;letter-spacing:4px;color:#7dd3fc;white-space:nowrap;text-align:center;text-shadow:0 0 30px rgba(125,211,252,.35)}
+#marca{align-self:stretch;font:900 84px/1 Inter;letter-spacing:.048em;color:#7dd3fc;white-space:nowrap;text-align:center;text-shadow:0 0 30px rgba(125,211,252,.35)}
 #selo{background:var(--red);border-radius:40px;padding:10px 22px;font:900 22px Inter;letter-spacing:1px}
 #selo:before{content:"●  "}
 /* abertura (quadro 0 já cheio) */
@@ -41,7 +41,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-fam
 /* número gigante */
 #num{position:absolute;left:56px;right:56px;top:480px;opacity:0}
 #num .k{font:900 30px Inter;letter-spacing:2px;text-transform:uppercase;color:#ffb3ad;margin-bottom:4px}
-#num .n{font:400 210px/1 'Archivo Black';letter-spacing:-6px;white-space:nowrap}
+#num .n{font:400 210px/1 'Archivo Black';letter-spacing:-6px;white-space:nowrap;width:max-content}
 #num .n small{font-size:.42em;letter-spacing:-1px;margin-left:10px}
 #num .n i{font-style:normal;font-size:.5em;letter-spacing:-1px;margin-right:8px;vertical-align:.18em}
 #num .l{font:700 40px/1.22 Inter;margin-top:8px;max-width:960px}
@@ -214,7 +214,10 @@ function cena(t){
   if(n){const k=prog(t,n.ini,n.dur||1.6); const v=lerp(n.de??0,n.ate,k);
     const pulso=1+0.06*Math.sin(clamp((t-n.ini-(n.dur||1.6))/.35)*Math.PI);
     const seta=n.seta?`<span class="seta" style="color:${n.seta==='▲'?'var(--grn)':'var(--red)'}">${n.seta}</span>`:'';
-    N.innerHTML=`<div class="k">${n.k}</div><div class="n" style="color:${n.cor||'#fff'};transform:scale(${pulso});transform-origin:left center">${n.pre?`<i>${n.pre}</i>`:''}${n.cru?Math.round(v):fmt(v,n.dec)}${n.unid?`<small>${n.unid}</small>`:''}${seta}</div>${n.l?`<div class="l">${n.l}</div>`:''}`;
+    const num=(x,px,tr)=>`<div class="k">${n.k}</div><div class="n" style="font-size:${px}px;color:${n.cor||'#fff'};transform:scale(${tr});transform-origin:left center">${n.pre?`<i>${n.pre}</i>`:''}${n.cru?Math.round(x):fmt(x,n.dec)}${n.unid?`<small>${n.unid}</small>`:''}${seta}</div>${n.l?`<div class="l">${n.l}</div>`:''}`;
+    // número + unidade longa ("+1.500 imóveis") encolhe até caber, medido no valor final e com folga do pulso (12/12/2026)
+    let px=210; N.innerHTML=num(n.ate,px,1); while(px>90&&N.querySelector('.n').offsetWidth*1.06>N.clientWidth){px-=6;N.querySelector('.n').style.fontSize=px+'px';}
+    N.innerHTML=num(v,px,pulso);
     N.style.opacity=vis(t,n.ini,n.fim);} else N.style.opacity=0;
   // gráfico de linha
   const g=ativo(C.graficos,t); const G=$('graf');
