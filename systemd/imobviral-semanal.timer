@@ -1,0 +1,9 @@
+[Unit]
+Description=imobviral — semanal às 07:00
+
+[Timer]
+OnCalendar=Sat *-*-* 07:00:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target
