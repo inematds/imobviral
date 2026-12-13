@@ -18,7 +18,7 @@ VALIDAR=1 SEM_LONGO=1 SO_ROTEIRO=1 auto/rodar.sh semanal  # para depois do rotei
 REUSAR_ROTEIRO=1 VALIDAR=1 SEM_LONGO=1 auto/rodar.sh semanal  # segue do roteiro pronto
 ```
 
-Agenda prevista (07:00, `systemd/`): diário de segunda a sexta, semanal no sábado, domingo no domingo. Ainda **não instalada**.
+Agenda (07:00, `systemd/`, instalada em 12/12/2026): diário de segunda a sexta, semanal no sábado, domingo no domingo. O vídeo pronto vai à fila do x3 e sai no próximo horário do lives1 (07, 10, 12, 16 ou 20 h).
 
 ## Regras
 

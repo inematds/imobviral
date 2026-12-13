@@ -20,7 +20,7 @@ Critério para entrar: vídeo falado nos últimos 30 dias, útil para corretor o
 | Rafael Scodelario | 9 | parado desde 12/2024 | fora: parado |
 | Bruno Cameschi | Corretor da Depressão 571 · pessoal 183 | parados desde 12/2023 (não confirmado que são dele) | fora: parados |
 
-## Substitutos (aguardam o ok do Nei)
+## Substitutos (aprovados pelo Nei em 12/12/2026)
 
 | Canal | Inscritos | Views medianas | Último vídeo | Por quê |
 |---|---|---|---|---|

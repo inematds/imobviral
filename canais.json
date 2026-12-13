@@ -7,11 +7,11 @@
     {"handle": "channel/UCTnPcdC8EMpnmcbuRrppxDA", "nome": "Altemir Rocha", "rk": "FORMAÇÃO DE CORRETORES", "origem": "lista do Nei", "ativo": true},
     {"handle": "channel/UCMsKtOcUJtPdU9D-m5vqVog", "nome": "Lucas Felt", "rk": "ALTO PADRÃO", "origem": "lista do Nei", "ativo": true},
     {"handle": "channel/UChw2doPlWRsPHMZz8TtNLvA", "nome": "Sophia Martins", "rk": "MERCADO IMOBILIÁRIO", "origem": "lista do Nei", "ativo": true},
-    {"handle": "channel/UCsAKVIdxY3sLRLBkXeCaRGA", "nome": "Segredos Imobiliários DWV", "rk": "LANÇAMENTOS E VENDAS", "origem": "substituto (12/12/2026, aguarda ok do Nei)", "ativo": true},
-    {"handle": "channel/UCT6X-QiGiJ_bG0RsM8rdy9A", "nome": "Mi Casa Podcast", "rk": "PODCAST DO SETOR", "origem": "substituto (12/12/2026, aguarda ok do Nei)", "ativo": true},
-    {"handle": "channel/UC4V_2nQG_oFPC4FC9TZfvNQ", "nome": "Imobiliária Escola", "rk": "CAPTAÇÃO E VENDAS", "origem": "substituto (12/12/2026, aguarda ok do Nei)", "ativo": true},
-    {"handle": "channel/UCk79lwcVSR_1f8yD5neWR8w", "nome": "Lucas Marques", "rk": "ROTINA DE IMOBILIÁRIA", "origem": "substituto (12/12/2026, aguarda ok do Nei)", "ativo": true},
-    {"handle": "channel/UCej8JEZuypZQiRGrqq9seDw", "nome": "Imobi Report", "rk": "GESTÃO E TECNOLOGIA", "origem": "substituto (12/12/2026, aguarda ok do Nei)", "ativo": true},
-    {"handle": "channel/UCcaOcaUhB-OJY0K7K6IOGFQ", "nome": "TV CRECI", "rk": "CONSELHO DE CORRETORES · SP", "origem": "substituto (12/12/2026, aguarda ok do Nei)", "ativo": true}
+    {"handle": "channel/UCsAKVIdxY3sLRLBkXeCaRGA", "nome": "Segredos Imobiliários DWV", "rk": "LANÇAMENTOS E VENDAS", "origem": "substituto (aprovado pelo Nei em 12/12/2026)", "ativo": true},
+    {"handle": "channel/UCT6X-QiGiJ_bG0RsM8rdy9A", "nome": "Mi Casa Podcast", "rk": "PODCAST DO SETOR", "origem": "substituto (aprovado pelo Nei em 12/12/2026)", "ativo": true},
+    {"handle": "channel/UC4V_2nQG_oFPC4FC9TZfvNQ", "nome": "Imobiliária Escola", "rk": "CAPTAÇÃO E VENDAS", "origem": "substituto (aprovado pelo Nei em 12/12/2026)", "ativo": true},
+    {"handle": "channel/UCk79lwcVSR_1f8yD5neWR8w", "nome": "Lucas Marques", "rk": "ROTINA DE IMOBILIÁRIA", "origem": "substituto (aprovado pelo Nei em 12/12/2026)", "ativo": true},
+    {"handle": "channel/UCej8JEZuypZQiRGrqq9seDw", "nome": "Imobi Report", "rk": "GESTÃO E TECNOLOGIA", "origem": "substituto (aprovado pelo Nei em 12/12/2026)", "ativo": true},
+    {"handle": "channel/UCcaOcaUhB-OJY0K7K6IOGFQ", "nome": "TV CRECI", "rk": "CONSELHO DE CORRETORES · SP", "origem": "substituto (aprovado pelo Nei em 12/12/2026)", "ativo": true}
   ]
 }
