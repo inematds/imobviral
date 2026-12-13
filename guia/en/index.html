@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<!-- Guia (EN) do Radar Imobiliário (imobviral). Versões: en/ e es/. Números: edição 2026-12-12-semanal-validacao e pesquisa/influenciadores.md. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Estate Radar: what the market said on YouTube, in 3 minutes</title>
+<meta name="description" content="Real Estate Radar follows ten real estate market channels on YouTube and makes a video summary of up to 3 minutes for real estate agents and agency owners, with the source of every fact on screen. Free at inema.club.">
+<meta property="og:title" content="Real Estate Radar: the market talks for hours, you listen for 3 minutes">
+<meta property="og:description" content="Ten real estate market channels in one short video a day, with the source of every fact on screen.">
+<meta property="og:image" content="https://inematds.github.io/imobviral/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imobviral/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/imobviral/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/imobviral/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+
+  /* cenas das travas */
+  [data-em]{opacity:.12;transition:opacity .3s,transform .3s,background .3s,border-color .3s,color .3s}
+  [data-em].on{opacity:1}
+  .canais{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .canais li{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:.93rem;transform:translateX(-10px)}
+  .canais li.on{transform:none}
+  .canais b{font:700 .75rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .canais .s{color:var(--ok)} .canais .x{color:var(--bad)}
+  .palavras{display:flex;flex-wrap:wrap;gap:5px}
+  .palavras i{font:600 .95rem Inter,sans-serif;padding:.2em .45em;border-radius:6px;border:1px solid var(--line);background:var(--card);opacity:.55}
+  .palavras i.on{opacity:1;border-color:var(--ok);color:var(--ok)}
+  .palavras i.nao.on{border-color:var(--bad);color:var(--bad);background:var(--badbg)}
+  .scan .veredito{opacity:.12} .scan .veredito.on{opacity:1}
+  .fone{max-width:250px;margin:0 auto;border:2px solid var(--dash);border-radius:26px;background:#05070b;color:#e9e9ee;padding:24px 18px;min-height:380px;display:flex;flex-direction:column;gap:12px}
+  .fone .fq{font:800 1.1rem/1.25 Sora,sans-serif} .fone small{display:block;font:500 .75rem Inter,sans-serif;color:#9a9aa6;margin-top:4px}
+  .fone .fn{font:800 4.4rem/1 Sora,sans-serif;color:#FACC15;transform:scale(.8);transform-origin:left} .fone .fn.on{transform:none} .fone .fn small{display:inline;font:800 1.8rem Sora,sans-serif;color:#FACC15}
+  .fone .fl{font-weight:600;font-size:.95rem;line-height:1.4} .fone .ff{margin-top:auto;font-size:.75rem;line-height:1.4;border-top:1px solid #272730;padding-top:10px} .fone .fa{font-size:.7rem;line-height:1.4;color:#9a9aa6}
+  @media (prefers-reduced-motion:reduce){[data-em]{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🏠 Real Estate Radar</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections">
+    <a href="#travas">3 safeguards</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Videos</a><a href="#prova">Measured</a>
+  </nav>
+  <span class="lang" aria-label="Language">
+    <a href="../">PT</a>
+    <a class="on" href="./" aria-current="true">EN</a>
+    <a href="../es/">ES</a>
+  </span>
+</div></div>
+<!-- ========== TOPO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Real Estate Radar</span> <span class="esp">what the market said on YouTube</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">The market talks for hours.</span> <span class="l">You catch it in 3 minutes.</span> <span class="l"><em>With the source on screen.</em></span></span>
+    </h1>
+    <p class="lead">You sell or manage property and don't have time to watch an hour-long podcast. Real Estate Radar reads what ten industry channels have published, picks out what's useful for your work, and makes one short video a day. Each fact appears with who said it, the channel, and the date.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Real Estate Radar: the week's market in 3 minutes" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch the radar</a>
+      <a class="btn ghost" href="#precisa">Build my own</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Watching is free, on YouTube, starting Dec. 13, 2026. The videos are in Portuguese.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Building your own takes a Linux computer and a paid Claude or ChatGPT subscription.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>In the first edition, 7 hours and 48 minutes of talk became a video under 2 minutes long.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Magnifying glass over a house in a residential neighborhood" width="1100" height="619"></figure>
+</div></header>
+
+<main>
+<!-- ========== IN ONE SENTENCE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>Real Estate Radar is a free program that reads videos from ten real estate market channels and puts together, on its own, a summary of up to 3 minutes for real estate agents and real estate agency owners.</strong> Three safeguards control what goes on air:</p>
+  <ul class="tres-j">
+    <li><b>channels picked by people</b>: only those a person approved get in;</li>
+    <li><b>checked quote</b>: each fact must come with a sentence that really exists in the source video;</li>
+    <li><b>source on screen</b>: you see who said it, where and when, and can check the original.</li>
+  </ul>
+  <p class="mut">You can just watch, or download the program and build a radar for your own topic. The video is for information: it is not investment advice or legal guidance.</p>
+</div></div></section>
+<!-- ========== WHO IT'S FOR ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it's for</p>
+  <h2>It's for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-corretor.jpg" alt="Real estate agent with keys in hand watches a video in front of a building" loading="lazy" width="760" height="507">
+      <h3>You're a real estate agent</h3>
+      <p>Between one showing and the next, you want to know what your most-listened-to peers are teaching about phone calls, winning listings, and new developments.</p>
+      <p class="usa">Uses: <b>the video of the day</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-gestor.jpg" alt="Real estate agency owner talks with the team at the office" loading="lazy" width="760" height="507">
+      <h3>You own or run a real estate agency</h3>
+      <p>You want a ready-made topic for the team meeting: after-hours customer service, rental portfolio, key returns.</p>
+      <p class="usa">Uses: <b>the video of the day</b> and <b>the weekly summary</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-criador.jpg" alt="Content creator in front of a computer at night" loading="lazy" width="760" height="507">
+      <h3>You want a radar for your own topic</h3>
+      <p>You create content or handle a company's communications and want the same system with the channels in your field.</p>
+      <p class="usa">Uses: <b>the open program</b></p></article>
+  </div>
+</div></section>
+<!-- ========== COMO FUNCIONA ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="Ten chosen channels, reading what was said, verified quote, source on screen, no ads and a video every day" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>From what channels say to a finished video, in 5 steps</h2>
+  <p class="sub">It starts at 7 a.m. A person picks the channels; the computer does the rest.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Someone picks the channels</h3></header>
+      <div class="quem"><span class="tag">A person</span><p>Puts together the list of who is worth listening to. Real Estate Radar has ten channels, checked one by one before being added.</p></div>
+      <p class="porque"><span>Why</span>An inactive channel or one that only sells courses spoils the summary.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>The program checks what's new</h3></header>
+      <div class="quem"><span class="tag prog">The program</span><p>Lists the new videos, takes the most viewed one from each channel first and downloads the text of what was said, which is the YouTube captions.</p></div>
+      <p class="porque"><span>Why</span>Every channel gets a turn, not just the biggest one.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>The AI writes the summary</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Reads what was said, picks out at least five topics and explains each one: what it is, what the person said and what changes for you.</p></div>
+      <p class="porque"><span>Why</span>A stray sentence doesn't help anyone do better work.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>The program checks the AI</h3></header>
+      <div class="quem"><span class="tag prog">The program</span><p>Searches the original text for every quote the AI presented as proof. If one doesn't exist, the AI gets one chance to fix it. If it gets it wrong again, there's no video.</p></div>
+      <p class="porque"><span>Why</span>AI can make things up. Here it has to show where it got them.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">5</span><h3>The video is assembled and queued</h3></header>
+      <div class="quem"><span class="tag prog">The program</span><p>Brings together the presenter, the big numbers and the source of each fact, and puts the video in the INEMA TDS channel's queue.</p></div>
+      <p class="porque"><span>Why</span>No one has to remember to publish it.</p>
+    </article>
+  </div>
+</div></section>
+<!-- ========== THE 3 SAFEGUARDS ========== -->
+<section id="travas"><div class="wrap">
+  <p class="kicker">The 3 safeguards</p>
+  <h2>What keeps made-up facts and advertising out of the summary</h2>
+  <p class="sub">The animations use data from the first edition, with videos from December 5 to 11, 2026.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena data-total="9500">
+        <div class="ctl"><span>Who makes the list</span><button type="button" data-btn>Pause</button></div>
+        <ul class="canais">
+          <li data-em="500"><span>Mi Casa Podcast</span><b class="s">in</b></li>
+          <li data-em="1300"><span>Guilherme Machado</span><b class="s">in</b></li>
+          <li data-em="2100"><span>Channel with no video since 2023</span><b class="x">out</b></li>
+          <li data-em="2900"><span>Lucas Marques</span><b class="s">in</b></li>
+          <li data-em="3700"><span>Channel with only product testimonials</span><b class="x">out</b></li>
+          <li data-em="4500"><span>Imobi Report</span><b class="s">in</b></li>
+        </ul>
+        <p class="veredito k" data-em="5500">10 channels approved by a person</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Safeguard 1</p>
+        <h3>Channels chosen by people</h3>
+        <p class="bom">The program never adds a new channel on its own.</p>
+        <p>Of the ten names suggested at the start, six didn't make it: they were inactive, rarely posted, or only showed product testimonials. Six other active channels took their place.</p>
+        <p class="analogia"><b>In everyday life:</b> it's the guest list at the door. The doorman doesn't decide who gets invited; he only lets in people who are on the list.</p>
+        <ul class="chips"><li>recent video with talking</li><li>useful for people who work in real estate</li><li>more than just ads</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena data-total="11500">
+        <div class="ctl"><span>Is the sentence in the video?</span><button type="button" data-btn>Pause</button></div>
+        <p class="lbl">Sentence the AI wants to use</p>
+        <p class="palavras"><i data-em="500">we</i> <i data-em="750">estimate</i> <i data-em="1000">that</i> <i data-em="1250">47%</i> <i data-em="1500">of</i> <i data-em="1750">the</i> <i data-em="2000">time</i> <i data-em="2250">it</i> <i data-em="2500">generates</i> <i data-em="2750">the</i> <i data-em="3000">lead</i></p>
+        <p class="veredito k" data-em="3500">Found it, word for word. OK to use.</p>
+        <p class="lbl">Altered sentence <span class="exemplo">example</span></p>
+        <p class="palavras"><i data-em="5000">47%</i> <i data-em="5300">of</i> <i class="nao" data-em="5600">deals</i> <i class="nao" data-em="5900">close</i> <i class="nao" data-em="6200">at</i> <i class="nao" data-em="6500">night</i></p>
+        <p class="veredito s" data-em="7000">Not in the video. Sent back for a fix.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Safeguard 2</p>
+        <h3>Checked quote</h3>
+        <p class="bom">The AI has to show proof, and a program checks that the proof exists.</p>
+        <p>For each fact, the AI hands over the exact piece of speech it came from. The program looks for that piece in the video's text. The summary around it is still written by the AI. A "lead," in the example sentence, is the contact information of someone interested in the property.</p>
+        <p class="analogia"><b>In everyday life:</b> it's like asking for the receipt before paying someone back. No receipt, no reimbursement.</p>
+        <ul class="chips"><li>one chance to fix it</li><li>wrong again, no video goes out</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena data-total="9000">
+        <div class="ctl"><span>What shows up on screen</span><button type="button" data-btn>Pause</button></div>
+        <div class="fone">
+          <p class="fq" data-em="500">Bernardo Dorigo<small>Mi Casa Podcast · Dec. 10</small></p>
+          <p class="fn" data-em="1500">47<small>%</small></p>
+          <p class="fl" data-em="2300">of contacts come in outside business hours, QuintoAndar estimates</p>
+          <p class="ff" data-em="3600"><b>Source:</b> Mi Casa Podcast, YouTube, Dec. 10, 2026</p>
+          <p class="fa" data-em="5000">This is not investment or legal advice.</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Safeguard 3</p>
+        <h3>Source on screen</h3>
+        <p class="bom">The video shows whose idea it is, and you can go to the original.</p>
+        <p>The host tells you what each person said and gives their name. The AI follows a rule to leave out any courses, mentoring, software, or properties the channels are selling, and to never promise earnings. At the end, there's just one invitation to INEMA's free courses.</p>
+        <p class="analogia"><b>In everyday life:</b> it's the coworker who gets back from an event and says "so-and-so said this" instead of "I heard somewhere."</p>
+        <ul class="chips"><li>name, channel, and date</li><li>no ads from the channels</li><li>disclaimer on every video</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Chosen channel</th><th>Checked quote</th><th>Source on screen</th></tr></thead>
+    <tbody>
+      <tr><th>Prevents</th><td>inactive or ad-only channels</td><td>facts with no proof in the original video</td><td>ideas with no owner, and advertising</td></tr>
+      <tr><th>Who handles it</th><td>a person</td><td>the program</td><td>the AI, following written rules</td></tr>
+      <tr><th>When</th><td>before a channel is added</td><td>in every edition, before recording</td><td>in every edition, during writing and editing</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+<!-- ========== QUESTÕES IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Important questions</p>
+  <h2>Two questions before you trust it</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>If it's been checked, is it true?</h3>
+  <p class="sub">Not necessarily. The program checks that the quote exists in the original video. It doesn't judge whether the person is right, and it doesn't review every word of the summary.</p>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What the check guarantees</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>The quote exists</strong><span>it's in the text of that video, from that channel.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>The source is on record</strong><span>the channel, video, and date for each fact are saved along with the quote.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>What it doesn't guarantee</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>That the summary has no errors</strong><span>the AI writes in its own words and can get the meaning wrong. The big number and the name on screen also come from the AI. That's why the source is shown.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>That the number applies to your city</strong><span>47% is one company's estimate, based on its own contacts.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>That the captions are perfect</strong><span>automatic captions get names wrong, and sometimes words too. When in doubt, open the original video.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>Doesn't this take viewers away from the channels?</h3>
+  <p class="sub">The idea is the opposite: the summary shows the thumbnail, name, and date of each creator's video, so you can go straight to what interests you.</p>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What the video uses</h3>
+      <p>The video's thumbnail, the name of the person speaking, and short quoted sentences, with the source. Everything else is retold in different words.</p>
+    </div>
+    <div class="bloco">
+      <h3>What it doesn't use</h3>
+      <p>It doesn't copy anyone's video or voice. The presenter is a digital version of Nei Maldaner, creator of INEMA, made with his image and voice.</p>
+    </div>
+  </div>
+  </div>
+</div></section>
+<!-- ========== BEFORE INSTALLING ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before installing</p>
+  <h2>To watch, all you need is YouTube. To build your own, you need this</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>You need</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A Linux computer, turned on when it's time for a run</strong><span>that's where the radar was built and tested, on Dec. 12, 2026. A powerful graphics card is only needed to transcribe videos without captions or to use your own voice.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A paid Claude or ChatGPT subscription</strong><span>this is the AI that writes the summary and helps you install it, through Claude Code or Codex.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A HeyGen subscription, if you want a presenter</strong><span>this is the service that creates the digital person who speaks in the video. Prices change: check each service's website.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>The radar doesn't promise</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>One-click installation</strong><span>it uses other free INEMA programs and requires some adjustments. The AI guides you, but set aside some time.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>A video on a slow news day</strong><span>if there's no good topic, it lets you know and doesn't publish.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Advice</strong><span>it doesn't tell you what to buy, sell, or sign.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+<!-- ========== NA PRÁTICA ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">In practice</p>
+  <h2>To set up your own radar, paste this request into your AI</h2>
+  <p class="sub">Do this on a Linux computer with a paid Claude or ChatGPT subscription. The presenter also requires a HeyGen subscription. On a phone, you can only <a href="#video">watch</a>.</p>
+  <ol class="tres">
+    <li><p>Open <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> in one of your folders. These are AIs that read files and run programs on your computer, asking for permission.</p></li>
+    <li><p>Paste the request and say what your topic is. The AI explains what your computer is missing before it touches anything.</p></li>
+    <li><p>Approve the channel list and first ask only for the text of the summary. Like it? Then ask for the video.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>The text is for the AI. You don't need to understand it, just copy it.</p>
+      <button class="btn" id="copiar" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the request</span></button>
+    </div>
+<pre id="pedidoTxt">Read the repository https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json and auto/roteiro.md). Explain to me in plain language what it does and what it needs to run. Don't install or change anything before I say yes. Then ask me what my topic is and which YouTube channels I follow. Check that each channel is active and has spoken content, and show me the list so I can approve it. Once I say yes: download the project and the others it uses, see what this computer is missing, and tell me what costs money. First, generate only the script for a test edition, run the quote check, and show me the result. Don't generate the presenter, don't publish any video, and don't send anything without my approval.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Just want to watch, without installing?</h3><p class="mut">The videos come out on the <a href="https://www.youtube.com/@inematdsx" target="_blank" rel="noopener">INEMA TDS</a> channel on YouTube.</p></div>
+    <div class="bloco"><h3>Where to download?</h3><p class="mut">There's no installer. Everything is in the repository, which is the project's folder on the internet: <a href="https://github.com/inematds/imobviral" target="_blank" rel="noopener">github.com/inematds/imobviral</a>.</p></div>
+    <div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands, the schedule, and the list of what to install are in the technical manual, the <a href="https://github.com/inematds/imobviral/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
+  </div>
+</div></div></section>
+<!-- ========== VÍDEOS ========== -->
+<section id="video"><div class="wrap"><div class="col">
+  <p class="kicker">Videos</p>
+  <h2>Where to watch the radar</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p class="sub">Episodes start on 12/13/2026. Monday through Friday, you get the daily recap. On Saturday, the week in review. On Sunday, what to carry into the week ahead. On weekends there's also a long version, 5 to 7 minutes.</p>
+  <div class="cta" style="margin-top:22px"><a class="btn" href="https://www.youtube.com/@inematdsx" target="_blank" rel="noopener">Open the INEMA TDS channel</a></div>
+</div></div></section>
+<!-- ========== MEDIDO ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Measured</p>
+  <h2>The first edition, in numbers</h2>
+  <div class="numeros">
+    <div class="numero"><b>7h48</b><span>of talk, adding up the 12 videos the program picked from 22 published during the week.</span></div>
+    <div class="numero"><b>1min57</b><span>is the length of the summary, with five topics from five channels.</span></div>
+    <div class="numero"><b>15 de 15</b><span>quotes used were found in the text of the original videos.</span></div>
+    <div class="numero"><b>4 de 10</b><span>names on the initial list made the cut. Six were replaced with active channels.</span></div>
+  </div>
+  <p class="sub" style="font-size:.93rem">Source: edition of 12/12/2026, with videos from 12/5 to 12/11. The channel selection is explained in <a href="https://github.com/inematds/imobviral/blob/main/pesquisa/influenciadores.md" target="_blank" rel="noopener">pesquisa/influenciadores.md</a>.</p>
+</div></section>
+<!-- ========== PERGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Questions</p>
+  <h2>Questions before you start</h2>
+  <div class="faq">
+    <details><summary>What are the ten channels?</summary><p>Guilherme Machado, Altemir Rocha, Lucas Felt, Sophia Martins, Segredos Imobiliários DWV, Mi Casa Podcast, Imobiliária Escola, Lucas Marques, Imobi Report, and TV CRECI. None of them sponsors or endorses the radar; they are public sources, cited by name.</p></details>
+    <details><summary>Do I need to know how to code?</summary><p>To watch, no. To set up your own, AI does the technical part, but there are several programs to connect to each other. It helps to have someone nearby who is comfortable with computers.</p></details>
+    <details><summary>Does it cost anything?</summary><p>Watching and downloading the program is free. To run your own, you use whatever Claude or ChatGPT subscriptions you already have and, if you want a presenter, HeyGen.</p></details>
+    <details><summary>Does it work for other topics?</summary><p>Yes. The same engine has already been used for law, accounting, health, finance, and soccer. What changes is the channels, the writing rules, and the notice at the end.</p></details>
+    <details><summary>What if the AI gets it wrong?</summary><p>If the quote it gave as proof doesn't exist in the video, it gets one chance to correct it; if it gets it wrong again, the episode is canceled. An error of interpretation can slip through: compare it with the original video, which is shown on screen.</p></details>
+  </div>
+</div></div></section>
+<!-- ========== FECHO ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>Who do you listen to most to do better real estate work?</h2>
+  <p>The Real Estate Radar program is free at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <div class="cta"><a class="btn" href="#video">Watch the radar</a><a class="btn ghost" href="#comecar">Copy the prompt and build mine</a></div>
+  <p class="tresv"><a href="https://www.youtube.com/@inematdsx" target="_blank" rel="noopener">Watch on YouTube</a><a href="https://github.com/inematds/imobviral" target="_blank" rel="noopener">The project on GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Real Estate Radar · an INEMA project</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/imobviral" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+
+<script>
+/* Textos da interface (traduzir nas versões en/ e es/) */
+var T={temaClaro:'Light theme',temaEscuro:'Dark theme',copiado:'Copied',avisoCopiado:'Request copied.',selecione:'Select the text and copy it',pausar:'Pause',repetir:'Replay'};
+(function(){
+  var K='imobviral-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+</script>
+<script>
+/* Cenas das 3 travas: cada item acende no seu tempo (data-em). Um loop rAF, pausado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var itens=[].slice.call(el.querySelectorAll('[data-em]')).map(function(i){return {el:i,em:+i.getAttribute('data-em')}});
+    var btn=el.querySelector('[data-btn]'), s={el:el,itens:itens,btn:btn,t:0,vis:false,play:!reduz,total:+el.getAttribute('data-total')};
+    btn.addEventListener('click',function(){
+      if(reduz||s.t>=s.total-1){ s.t=0; s.play=true; } else s.play=!s.play;
+      btn.textContent=s.play?T.pausar:T.repetir; desenha(s); kick(); });
+    if(reduz){ s.t=s.total-1; btn.textContent=T.repetir; }
+    desenha(s); return s;
+  });
+  function desenha(s){ s.itens.forEach(function(i){ i.el.classList.toggle('on',s.t>=i.em); }); }
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){ if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){ var dt=Math.min(64,now-ult), algum=false; ult=now;
+    cenas.forEach(function(s){ if(!s.vis||!s.play) return; algum=true; s.t+=dt;
+      if(s.t>=s.total){ if(reduz){ s.t=s.total-1; s.play=false; s.btn.textContent=T.repetir; } else s.t=0; }
+      desenha(s); });
+    if(algum) requestAnimationFrame(loop); else rodando=false; }
+  kick();
+})();
+</script>
+</body>
+</html>
