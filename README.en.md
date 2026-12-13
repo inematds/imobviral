@@ -70,6 +70,6 @@ To cover a different topic, update `canais.json`, change the audience and rules 
 
 - Include only facts and figures that appear in the transcript, and always say who provided them.
 - Leave out promises of profits or guaranteed increases in property value. Exclude ads for courses, coaching, customer management software (CRM), or properties.
-- Include “This is not a recommendation to invest or legal advice.” in every video.
+- Include “This is not investment or legal advice.” in every video.
 
 MIT license. The quoted content belongs to the original channels, which are credited on screen. The channels do not sponsor or endorse the project.
