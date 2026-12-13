@@ -6,7 +6,7 @@
 
 ## O que é
 
-O Radar Imobiliário é um programa gratuito que lê os vídeos de dez canais do mercado imobiliário no YouTube e monta, sozinho, um resumo de 2 a 3 minutos para corretores e donos de imobiliária. Cada fato aparece com quem disse, o canal e a data, e só passa se o trecho estiver mesmo no vídeo de origem. Para assistir, basta o YouTube. Para montar o seu próprio radar, você precisa de um computador com Linux e de uma assinatura do Claude ou do ChatGPT.
+O Radar Imobiliário é um programa gratuito que lê os vídeos de dez canais do mercado imobiliário no YouTube e monta, sozinho, um resumo de até 3 minutos para corretores e donos de imobiliária. Cada fato aparece com quem disse, o canal e a data, e precisa vir com um trecho que exista mesmo na transcrição do vídeo de origem. Para assistir, basta o YouTube. Para montar o seu próprio radar, você precisa de um computador com Linux e de uma assinatura do Claude ou do ChatGPT.
 
 ## 📖 Guia de uso
 
@@ -26,7 +26,7 @@ Leia o repositório https://github.com/inematds/imobviral (README, CLAUDE.md, ca
 2. ⚙️ **Agenda:** às 07:00, `systemd/imobviral-{diario,semanal,domingo}.timer` chama `auto/rodar.sh <modo>`.
 3. ⚙️ **Coleta:** `coleta/listar.py` lista os vídeos do período; `coleta/transcrever.sh` pega a legenda do YouTube ou, sem ela, usa o Whisper local.
 4. 🤖 **Roteiro:** `auto/roteiro_ia.py` (assinatura, motor em `auto/ia.yaml`) escreve `base.md`, `roteiro.json` e `legenda.txt`.
-5. ⚙️ **Conferência:** `auto/checar.py` procura cada citação na transcrição. Reprovou duas vezes, o vídeo não sai.
+5. ⚙️ **Conferência:** `auto/checar.py` procura na transcrição cada trecho do `base.md`. Reprovou duas vezes, o vídeo não sai. Ele não compara a fala inteira com o trecho: isso fica com a regra do roteiro e com quem assiste.
 6. ⚙️ **Avatar e vídeo:** `motor/avatar_heygen.sh` (estúdio HeyGen, assinatura) e o render quadro a quadro (`motor/gerar_cena.py`, `motor/compor_avatar.sh`).
 7. ⚙️ **Entrega:** `auto/publicar.sh` deixa o vídeo pendente; o Radar Viral (a cada 5 min) leva à fila do `yt-pub-x3`, que publica no próximo horário do canal INEMA TDS (07, 10, 12, 16 ou 20 h).
 8. 🤖 **Sábado e domingo:** além do curto, sai o longo 16:9 (`auto/roteiro-longo.md` e `auto/longo.sh`).
