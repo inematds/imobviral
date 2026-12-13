@@ -1,24 +1,70 @@
-# imobviral
+# Radar Imobiliário (imobviral)
 
-Radar imobiliário em vídeo: o sistema lê o que os influenciadores do mercado imobiliário disseram no YouTube e monta um vídeo 9:16 para **corretores e donos de imobiliária**, com a fonte de cada fato na tela e o avatar do Nei comentando. Mesmo motor do [advviral](https://github.com/inematds/advviral).
+[![Radar Imobiliário](guia/assets/banner.jpg)](https://inematds.github.io/imobviral/guia/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
+
+O Radar Imobiliário é um programa gratuito que lê os vídeos de dez canais do mercado imobiliário no YouTube e monta, sozinho, um resumo de 2 a 3 minutos para corretores e donos de imobiliária. Cada fato aparece com quem disse, o canal e a data, e só passa se o trecho estiver mesmo no vídeo de origem. Para assistir, basta o YouTube. Para montar o seu próprio radar, você precisa de um computador com Linux e de uma assinatura do Claude ou do ChatGPT.
+
+## 📖 Guia de uso
+
+Guia completo (landing + passo a passo): **https://inematds.github.io/imobviral/guia/**
+
+## Comece colando este pedido na sua IA
+
+```text
+Leia o repositório https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json e auto/roteiro.md). Me explique em linguagem simples o que ele faz e o que ele precisa para rodar. Não instale nem mude nada antes do meu sim.
+```
+
+---
 
 ## O processo, do início ao fim
 
-1. 🧠 **Fontes:** o Nei aprova os canais de `canais.json` (validação em `pesquisa/influenciadores.md`).
-2. ⚙️ **Coleta:** `coleta/listar.py` lista os vídeos do período; `coleta/transcrever.sh` pega a legenda do YouTube ou, sem ela, usa o Whisper local.
-3. 🤖 **Roteiro:** `auto/roteiro_ia.py` (assinatura, motor em `auto/ia.yaml`) escreve `base.md`, `roteiro.json` e `legenda.txt`.
-4. ⚙️ **Conferência:** `auto/checar.py` procura cada citação na transcrição. Reprovou duas vezes, o vídeo não sai.
-5. ⚙️ **Avatar e vídeo:** `motor/avatar_heygen.sh` (estúdio HeyGen) e o render quadro a quadro.
-6. ⚙️ **Entrega:** `auto/publicar.sh` manda ao lives1 ou, em validação, só ao bot v3.
+1. 🧠 **Fontes:** o Nei aprova os canais de `canais.json` (validação em [`pesquisa/influenciadores.md`](pesquisa/influenciadores.md)).
+2. ⚙️ **Agenda:** às 07:00, `systemd/imobviral-{diario,semanal,domingo}.timer` chama `auto/rodar.sh <modo>`.
+3. ⚙️ **Coleta:** `coleta/listar.py` lista os vídeos do período; `coleta/transcrever.sh` pega a legenda do YouTube ou, sem ela, usa o Whisper local.
+4. 🤖 **Roteiro:** `auto/roteiro_ia.py` (assinatura, motor em `auto/ia.yaml`) escreve `base.md`, `roteiro.json` e `legenda.txt`.
+5. ⚙️ **Conferência:** `auto/checar.py` procura cada citação na transcrição. Reprovou duas vezes, o vídeo não sai.
+6. ⚙️ **Avatar e vídeo:** `motor/avatar_heygen.sh` (estúdio HeyGen, assinatura) e o render quadro a quadro (`motor/gerar_cena.py`, `motor/compor_avatar.sh`).
+7. ⚙️ **Entrega:** `auto/publicar.sh` deixa o vídeo pendente; o Radar Viral (a cada 5 min) leva à fila do `yt-pub-x3`, que publica no próximo horário do canal INEMA TDS (07, 10, 12, 16 ou 20 h).
+8. 🤖 **Sábado e domingo:** além do curto, sai o longo 16:9 (`auto/roteiro-longo.md` e `auto/longo.sh`).
 
 ```bash
-auto/rodar.sh semanal                                   # rodada completa
-VALIDAR=1 SEM_LONGO=1 auto/rodar.sh semanal             # só para o bot v3, sem YouTube
-VALIDAR=1 SEM_LONGO=1 SO_ROTEIRO=1 auto/rodar.sh semanal  # para depois do roteiro
+auto/rodar.sh semanal                                         # rodada completa (publica)
+VALIDAR=1 SEM_LONGO=1 auto/rodar.sh semanal                   # só para o bot, sem YouTube
+VALIDAR=1 SEM_LONGO=1 SO_ROTEIRO=1 auto/rodar.sh semanal      # para depois do roteiro
 REUSAR_ROTEIRO=1 VALIDAR=1 SEM_LONGO=1 auto/rodar.sh semanal  # segue do roteiro pronto
+touch edicoes/<edição>/SEGURAR                                # segura a publicação de uma edição
 ```
 
-Agenda (07:00, `systemd/`, instalada em 12/12/2026): diário de segunda a sexta, semanal no sábado, domingo no domingo. O vídeo pronto vai à fila do x3 e sai no próximo horário do lives1 (07, 10, 12, 16 ou 20 h).
+## Instalação técnica
+
+Testado em Linux, em 12/12/2026. Não é um app isolado: ele usa outros projetos públicos do INEMA, todos em `~/projetos/`.
+
+| Precisa para | O quê |
+|---|---|
+| Coleta | `yt-dlp`, `ffmpeg`, `python3` |
+| Transcrição sem legenda | [inemavox](https://github.com/inematds/inemavox) (Whisper local, GPU) |
+| Roteiro | `claude` ou `codex` logado na assinatura (`auto/ia.yaml`) |
+| Render | Node + Playwright/Chromium em `motor/` |
+| Avatar e longo | [explicavideos](https://github.com/inematds/explicavideos), com o perfil do HeyGen logado e tela virtual `:99` |
+| Versão com foto | [cardshorts](https://github.com/inematds/cardshorts) (voz local e trilha) |
+| Aviso no Telegram | [refazvideo](https://github.com/inematds/refazvideo) |
+| Publicação | [yt-pubx](https://github.com/inematds/yt-pubx); a fila `yt-pub-x3` e o `radar-viral` são da máquina do INEMA |
+
+```bash
+cd ~/projetos && git clone https://github.com/inematds/imobviral
+cd imobviral/motor && npm install playwright && npx playwright install chromium && cd ..
+SEM_BOT=1 VALIDAR=1 SEM_LONGO=1 SO_ROTEIRO=1 auto/rodar.sh semanal   # teste: só o roteiro, sem avatar nem envio
+tail -f edicoes/$(date +%F)-semanal-validacao/rodada.log
+# agenda das 07:00 (só depois de aprovar o teste)
+cp systemd/imobviral-* ~/.config/systemd/user/ && systemctl --user daemon-reload
+systemctl --user enable --now imobviral-diario.timer imobviral-semanal.timer imobviral-domingo.timer
+```
+
+Para outro assunto: troque `canais.json`, o público e as regras em `auto/roteiro.md` e `auto/roteiro-longo.md`, e o aviso obrigatório em `auto/checar.py`.
 
 ## Regras
 
@@ -26,4 +72,4 @@ Agenda (07:00, `systemd/`, instalada em 12/12/2026): diário de segunda a sexta,
 - Sem promessa de ganho nem valorização certa. Propaganda de curso, mentoria, CRM ou imóvel fica fora.
 - "Não é recomendação de investimento nem orientação jurídica." em todo vídeo.
 
-Licença MIT. O conteúdo citado pertence aos canais de origem, creditados na tela.
+Licença MIT. O conteúdo citado pertence aos canais de origem, creditados na tela. Os canais não patrocinam nem aprovam o projeto.

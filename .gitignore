@@ -25,3 +25,5 @@ edicoes/*/claude.log
 # Executor de IA: registros locais
 **/ia-execucoes.jsonl
 auto/ia.lock
+*.codex.log
+guia/assets/hero.png
