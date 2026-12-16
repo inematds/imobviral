@@ -12,6 +12,8 @@ O Radar Imobiliário é um programa gratuito que lê os vídeos de dez canais do
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/imobviral/guia/**
 
+Construir do zero, para o seu setor (da pasta vazia ao roteiro diário): [PLAYBOOK.md](PLAYBOOK.md)
+
 ## Comece colando este pedido na sua IA
 
 ```text
@@ -63,6 +65,8 @@ tail -f edicoes/$(date +%F)-semanal-validacao/rodada.log
 cp systemd/imobviral-* ~/.config/systemd/user/ && systemctl --user daemon-reload
 systemctl --user enable --now imobviral-diario.timer imobviral-semanal.timer imobviral-domingo.timer
 ```
+
+O roteiro também precisa do arquivo `~/.config/inema/modelos.env`, com o nome do modelo da sua assinatura: veja o passo 1 do [PLAYBOOK.md](PLAYBOOK.md).
 
 Para outro assunto: troque `canais.json`, o público e as regras em `auto/roteiro.md` e `auto/roteiro-longo.md`, e o aviso obrigatório em `auto/checar.py`.
 

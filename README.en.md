@@ -12,6 +12,8 @@ Real Estate Radar is a free program that reviews videos from ten real estate cha
 
 Find the overview and step-by-step instructions at **https://inematds.github.io/imobviral/guia/en/**
 
+Build it from scratch for your industry (from an empty folder to a daily script): [PLAYBOOK.en.md](PLAYBOOK.en.md)
+
 ## Start by pasting this prompt into your AI assistant
 
 ```text

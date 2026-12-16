@@ -12,6 +12,8 @@ El Radar Inmobiliario es un programa gratuito que revisa los videos de diez cana
 
 Guía completa (página de presentación e instrucciones paso a paso): **https://inematds.github.io/imobviral/guia/es/**
 
+Constrúyelo desde cero para tu sector (de una carpeta vacía al guion diario): [PLAYBOOK.es.md](PLAYBOOK.es.md)
+
 ## Empieza pegando este mensaje en tu IA
 
 ```text
