@@ -3,8 +3,8 @@
 Colunas: data, modo, handle, id do vídeo, assunto (do roteiro), título do vídeo.
 Só entra o vídeo CITADO no base.md da edição publicada: o que foi escolhido e ficou de fora continua disponível.
 uso:
-  auto/usados.py ids                        ids já usados pelo diário (um por linha)
-  auto/usados.py recentes <AAAA-MM-DD> [N]  assuntos do diário nos N dias antes da data (padrão 7), para o roteiro
+  auto/usados.py ids                        ids já publicados em qualquer modo (o diário não repete; um por linha)
+  auto/usados.py recentes <AAAA-MM-DD> [N]  assuntos publicados nos N dias antes da data (padrão 7), para o roteiro
   auto/usados.py registrar <edição> <AAAA-MM-DD> <modo>"""
 import json, re, sys
 from datetime import date, timedelta
@@ -53,12 +53,13 @@ def registrar(ed, dia, modo):
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "ids":
-        print("\n".join(sorted({l[3] for l in linhas() if l[1] == "diario"})))
+        # todo vídeo já publicado, de qualquer modo: o diário de segunda repetia 3 dos 5 vídeos do domingo (Nei, 16/12/2026)
+        print("\n".join(sorted({l[3] for l in linhas()})))
     elif cmd == "recentes":
         fim = date.fromisoformat(sys.argv[2]); ini = fim - timedelta(days=int(sys.argv[3]) if len(sys.argv) > 3 else 7)
         nm = nomes()
         for l in linhas():
-            if l[1] == "diario" and ini.isoformat() <= l[0] < fim.isoformat():
+            if ini.isoformat() <= l[0] < fim.isoformat():
                 print(f"- {l[0][8:10]}/{l[0][5:7]} · {nm.get(l[2], l[2])} · {l[4] or l[5]}")
     elif cmd == "registrar" and len(sys.argv) == 5:
         registrar(*sys.argv[2:5])
