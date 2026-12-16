@@ -1,0 +1,35 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "Wfelp_ESg5g",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Usados: vendas sobem 5,85% em SP. E o aluguel?",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "IyYdTEjWFqQ",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Mais de 14 mil imóveis de aluguel: como a carteira vira venda?",
+   "data": "2026-12-14",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "iFcoohlYqoc",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Como 14 mil imóveis de aluguel abastecem a revenda",
+   "data": "2026-12-13",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
