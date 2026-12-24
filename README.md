@@ -20,6 +20,28 @@ Construir do zero, para o seu setor (da pasta vazia ao roteiro diário): [PLAYBO
 Leia o repositório https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json e auto/roteiro.md). Me explique em linguagem simples o que ele faz e o que ele precisa para rodar. Não instale nem mude nada antes do meu sim.
 ```
 
+## O que vem no kit
+
+Este kit serve para transformar os vídeos novos dos canais que você escolher em um roteiro de resumo, com quem disse, a data e o trecho original de cada fato. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Lista de canais](canais.json)**: guarda os dez canais do mercado imobiliário que o radar acompanha; você troca, inclui ou pausa cada um.
+- **[Coleta dos vídeos](coleta/)**: lista os vídeos do período e pega a legenda; sem legenda, transcreve com outro programa do INEMA, instalado à parte.
+- **[Regras do roteiro](auto/roteiro.md)**: dizem à IA como escrever o vídeo curto e o longo: explicar cada assunto, citar a fonte e não prometer ganho.
+- **[Rodada automática](auto/rodar.sh)**: junta as etapas em ordem: coleta, roteiro, conferência e vídeo; no modo de teste, para no roteiro e não publica.
+- **[Conferência dos trechos](auto/checar.py)**: procura cada trecho citado na transcrição e aponta o que não achou; não julga se a fala resume bem o trecho.
+- **[Montagem do vídeo](motor/)**: cria as cenas e junta com o apresentador digital; pede placa de vídeo, outros projetos do INEMA e ajustes.
+
+**O que vem junto**
+
+- **[Manual passo a passo](PLAYBOOK.md)**: leva da pasta vazia ao roteiro diário, com pedidos prontos para a sua IA adaptar o radar a outro setor.
+- **[Escolha da IA](auto/ia.yaml)**: define qual IA escreve cada tipo de roteiro, Claude ou Codex (a IA do ChatGPT), e quanto tempo ela pode levar.
+- **[Memória do que já saiu](auto/usados.py)**: anota os vídeos citados nas edições registradas, para o resumo diário não repetir os mesmos.
+- **[Horários e publicação](systemd/)**: marcam a rodada para as 7h e entregam o vídeo pronto; o envio ao YouTube foi feito para o INEMA e pede adaptação.
+- **[Edição de exemplo](edicoes/referencia/)**: mostra à IA o formato certo do roteiro e da tabela de fatos; o exemplo é de finanças, não de imóveis.
+- **[Pesquisa dos canais e testes](pesquisa/influenciadores.md)**: mostram por que cada canal entrou ou saiu e conferem, em dez testes, a parte que grava o roteiro.
+
 ---
 
 ## O processo, do início ao fim

@@ -20,6 +20,28 @@ Constrúyelo desde cero para tu sector (de una carpeta vacía al guion diario): 
 Lee el repositorio https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json y auto/roteiro.md). Explícame en palabras sencillas qué hace y qué necesita para funcionar. No instales ni cambies nada hasta que te dé permiso.
 ```
 
+## Qué incluye el kit
+
+Este kit te ayuda a convertir los videos nuevos de los canales que elijas en un guion para el resumen, con quién dio cada dato, la fecha y el fragmento original. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Lista de canales](canais.json)**: guarda los diez canales del mercado inmobiliario que sigue el radar. Puedes cambiarlos, agregar otros o pausarlos.
+- **[Recopilación de videos](coleta/)**: hace una lista de los videos del período y descarga los subtítulos. Si un video no tiene subtítulos, lo transcribe con otro programa del INEMA que se instala por separado.
+- **[Reglas del guion (en portugués)](auto/roteiro.md)**: le indican a la IA cómo escribir el video corto y el largo: explicar cada tema, citar la fuente y evitar promesas de ganancias.
+- **[Ejecución automática](auto/rodar.sh)**: ejecuta las etapas en orden: recopilación, guion, verificación y montaje del video. En modo de prueba se detiene en el guion y no publica.
+- **[Verificación de fragmentos](auto/checar.py)**: busca cada fragmento citado en la transcripción e indica cuáles no encontró. La revisión se limita a comprobar si el fragmento aparece, sin evaluar si el guion lo resume bien.
+- **[Montaje del video](motor/)**: crea las escenas y las une con el presentador digital. Requiere una tarjeta gráfica, otros proyectos del INEMA y algunos ajustes.
+
+**Qué incluye**
+
+- **[Manual paso a paso](PLAYBOOK.es.md)**: te guía desde una carpeta vacía hasta el guion diario, con instrucciones listas para pedirle a tu IA que adapte el radar a otro sector.
+- **[Elección de la IA](auto/ia.yaml)**: define qué IA escribe cada tipo de guion, Claude o Codex (la IA de ChatGPT), y cuánto tiempo puede tardar.
+- **[Historial de ediciones](auto/usados.py)**: registra los videos citados en las ediciones guardadas para evitar que se repitan en el resumen diario.
+- **[Horarios y publicación](systemd/)**: programan la ejecución para las 7 de la mañana y entregan el video listo. La subida a YouTube está configurada para el INEMA y requiere ajustes para usarla en otro canal.
+- **[Edición de ejemplo](edicoes/referencia/)**: le muestra a la IA el formato del guion y de la tabla de datos, con un ejemplo del sector financiero.
+- **[Investigación de canales y pruebas (en portugués)](pesquisa/influenciadores.md)**: muestran por qué se incluyó o se quitó cada canal y comprueban, con diez pruebas, que el programa guarda el guion.
+
 ---
 
 ## El proceso, de principio a fin

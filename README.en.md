@@ -20,6 +20,28 @@ Build it from scratch for your industry (from an empty folder to a daily script)
 Read the repository at https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json, and auto/roteiro.md). Explain in plain language what it does and what it needs to run. Wait for my approval before installing or changing anything.
 ```
 
+## What’s in the kit
+
+This kit helps you turn new videos from the channels you choose into a summary script that shows who said what, when they said it, and the original quote for each fact. Here’s what you get:
+
+**Main components**
+
+- **[Channel list](canais.json)**: keeps track of the ten real estate market channels the radar follows. You can swap out, add, or pause channels.
+- **[Video collection](coleta/)**: lists videos from the selected time period and downloads their YouTube captions. If captions are unavailable, it transcribes the videos using a separate INEMA program that you install.
+- **[Script rules (in Portuguese)](auto/roteiro.md)**: tell the AI how to write the short and long videos by explaining each topic, citing the source, and avoiding promises of returns.
+- **[Automated run](auto/rodar.sh)**: collects videos, writes the script, checks the quotes, and assembles the video in that order. In test mode, it stops after writing the script and skips publication.
+- **[Quote check](auto/checar.py)**: looks for each quote in the transcript and flags any it can't find. It checks whether the quote appears and leaves it to you to judge whether the script summarizes the passage accurately.
+- **[Video assembly](motor/)**: creates the scenes and puts them together with the digital presenter. It requires a graphics card, other INEMA projects, and some setup.
+
+**What's included**
+
+- **[Step-by-step guide](PLAYBOOK.en.md)**: takes you from an empty folder to a daily summary script, with ready-to-use prompts that help your AI adapt the radar to another industry.
+- **[AI selection](auto/ia.yaml)**: lets you choose which AI writes each type of script, Claude or Codex (ChatGPT's AI), and how long it can take.
+- **[Coverage history](auto/usados.py)**: tracks the videos cited in each edition it logs so the daily summary can avoid repeating them.
+- **[Scheduling and publishing](systemd/)**: schedules the run for 7 a.m. and delivers the finished video. The YouTube upload was built for INEMA and needs to be adapted for your channel.
+- **[Sample edition](edicoes/referencia/)**: shows the AI how to format the script and the table of facts using an example from finance.
+- **[Channel research and tests (in Portuguese)](pesquisa/influenciadores.md)**: explain why each channel was added or removed and verify that the program saves the script correctly across ten tests.
+
 ---
 
 ## The process from start to finish
