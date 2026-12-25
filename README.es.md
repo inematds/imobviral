@@ -20,6 +20,14 @@ Constrúyelo desde cero para tu sector (de una carpeta vacía al guion diario): 
 Lee el repositorio https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json y auto/roteiro.md). Explícame en palabras sencillas qué hace y qué necesita para funcionar. No instales ni cambies nada hasta que te dé permiso.
 ```
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Para armar tu radar, necesitas una computadora con Linux y tarjeta de video y una suscripción a Claude o a ChatGPT. HeyGen, solo para tener presentador digital, se paga aparte: consulta el precio en el sitio oficial. Tal como viene, el kit no usa API de IA que cobre por uso.
+
+- **🧠 IA:** Escribe el guion corto y el largo a partir de las transcripciones. Si la verificación lo rechaza, lo escribe de nuevo. Cada escritura gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Lista los videos, obtiene los subtítulos y verifica los fragmentos. Transcribir videos sin subtítulos y armar el video se ejecutan en tu computadora y requieren tarjeta de video.
+- **🔌 Servicio externo:** HeyGen: presentador digital, servicio de pago y opcional. Las API de IA que cobran por uso existen como opción, pero vienen desactivadas.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a convertir los videos nuevos de los canales que elijas en un guion para el resumen, con quién dio cada dato, la fecha y el fragmento original. Para eso, recibes lo siguiente:

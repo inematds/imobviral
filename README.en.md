@@ -20,6 +20,14 @@ Build it from scratch for your industry (from an empty folder to a daily script)
 Read the repository at https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json, and auto/roteiro.md). Explain in plain language what it does and what it needs to run. Wait for my approval before installing or changing anything.
 ```
 
+## How much it costs
+
+The guide and the kit are free. To build your own radar, you need a Linux computer with a graphics card and a Claude or ChatGPT subscription. HeyGen, only needed if you want a digital presenter, is paid separately: check the price on the official website. As it comes, the kit doesn't use any pay-per-use AI API.
+
+- **🧠 AI:** Writes the short script and the long one from the transcripts. If the check fails, it writes again. Each write uses up part of your plan's limit.
+- **⚙️ Software, no AI:** Lists the videos, gets the captions and checks the quotes. Transcribing videos without captions and putting the video together run on your computer and require a graphics card.
+- **🔌 External service:** HeyGen: digital presenter, a paid and optional service. Pay-per-use AI APIs are available as an option, but they come turned off.
+
 ## What’s in the kit
 
 This kit helps you turn new videos from the channels you choose into a summary script that shows who said what, when they said it, and the original quote for each fact. Here’s what you get:

@@ -509,6 +509,28 @@
 </div></section>
 
 <!-- ========== ANTES DE INSTALAR ========== -->
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">Quanto custa</p>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Para montar o seu radar, você precisa de um computador com Linux e placa de vídeo e de uma assinatura do Claude ou do ChatGPT. O HeyGen, só para ter apresentador digital, é pago à parte: confira o preço no site oficial. Como vem, o kit não usa API de IA cobrada por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Escreve o roteiro curto e o longo a partir das transcrições. Se a conferência reprovar, escreve de novo. Cada escrita gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Lista os vídeos, pega as legendas e confere os trechos. Transcrever vídeo sem legenda e montar o vídeo rodam no seu computador e pedem placa de vídeo.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>HeyGen: apresentador digital, serviço pago e opcional. APIs de IA que cobram por uso existem como opção, mas vêm desligadas.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Escolher os canais que o radar acompanha</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Listar os vídeos novos do período</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Pegar a legenda ou transcrever no computador</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo"><code>MODELO</code>, só na transcrição sem legenda</td></tr>
+<tr><td data-l="Etapa">Escrever o roteiro e a tabela de fatos</td><td data-l="Quem faz">🧠 Claude ou Codex</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo"><code>motor</code> e <code>modelo</code> de cada etapa</td></tr>
+<tr><td data-l="Etapa">Conferir se cada trecho existe na transcrição</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Criar o apresentador digital, se quiser</td><td data-l="Quem faz">🔌 HeyGen</td><td data-l="O que gasta">assinatura do HeyGen</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Acertar o tempo da legenda e montar o vídeo final</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">modelo local fixo, sem custo</td></tr>
+</table></div>
+<p class="cu-n">No <code>auto/ia.yaml</code>, o modelo vem como o apelido <code>SUPER</code>: o nome real fica em <code>INEMA_CLAUDE_SUPER</code> ou <code>INEMA_CODEX_SUPER</code>, no arquivo <code>modelos.env</code> do seu computador.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Antes de instalar</p>
   <h2>Para assistir, só o YouTube. Para montar o seu, isto aqui</h2>

@@ -20,6 +20,14 @@ Construir do zero, para o seu setor (da pasta vazia ao roteiro diário): [PLAYBO
 Leia o repositório https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json e auto/roteiro.md). Me explique em linguagem simples o que ele faz e o que ele precisa para rodar. Não instale nem mude nada antes do meu sim.
 ```
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Para montar o seu radar, você precisa de um computador com Linux e placa de vídeo e de uma assinatura do Claude ou do ChatGPT. O HeyGen, só para ter apresentador digital, é pago à parte: confira o preço no site oficial. Como vem, o kit não usa API de IA cobrada por uso.
+
+- **🧠 IA:** Escreve o roteiro curto e o longo a partir das transcrições. Se a conferência reprovar, escreve de novo. Cada escrita gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Lista os vídeos, pega as legendas e confere os trechos. Transcrever vídeo sem legenda e montar o vídeo rodam no seu computador e pedem placa de vídeo.
+- **🔌 Serviço externo:** HeyGen: apresentador digital, serviço pago e opcional. APIs de IA que cobram por uso existem como opção, mas vêm desligadas.
+
 ## O que vem no kit
 
 Este kit serve para transformar os vídeos novos dos canais que você escolher em um roteiro de resumo, com quem disse, a data e o trecho original de cada fato. Para isso, você recebe:
