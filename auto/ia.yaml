@@ -31,54 +31,54 @@ etapas:
   # roteiro_curto_diario: capacidade texto; timeout em segundos.
   roteiro_curto_diario:
     tipo: assinatura
-    motor: codex
-    modelo: EXECUTOR
-    esforco: EXECUTOR
+    motor: claude
+    modelo: SUPER
+    esforco: medium
     capacidade: texto
     timeout: 900
     max_tokens: 12000
   # roteiro_curto_semanal: capacidade texto; timeout em segundos.
   roteiro_curto_semanal:
     tipo: assinatura
-    motor: codex
-    modelo: EXECUTOR
-    esforco: EXECUTOR
+    motor: claude
+    modelo: SUPER
+    esforco: medium
     capacidade: texto
     timeout: 900
     max_tokens: 12000
   # roteiro_curto_domingo: capacidade texto; timeout em segundos.
   roteiro_curto_domingo:
     tipo: assinatura
-    motor: codex
-    modelo: EXECUTOR
-    esforco: EXECUTOR
+    motor: claude
+    modelo: SUPER
+    esforco: medium
     capacidade: texto
     timeout: 900
     max_tokens: 12000
   # roteiro_longo_diario: capacidade texto; timeout em segundos.
   roteiro_longo_diario:
     tipo: assinatura
-    motor: codex
-    modelo: EXECUTOR
-    esforco: EXECUTOR
+    motor: claude
+    modelo: SUPER
+    esforco: medium
     capacidade: texto
     timeout: 900
     max_tokens: 12000
   # roteiro_longo_semanal: capacidade texto; timeout em segundos.
   roteiro_longo_semanal:
     tipo: assinatura
-    motor: codex
-    modelo: EXECUTOR
-    esforco: EXECUTOR
+    motor: claude
+    modelo: SUPER
+    esforco: medium
     capacidade: texto
     timeout: 900
     max_tokens: 12000
   # roteiro_longo_domingo: capacidade texto; timeout em segundos.
   roteiro_longo_domingo:
     tipo: assinatura
-    motor: codex
-    modelo: EXECUTOR
-    esforco: EXECUTOR
+    motor: claude
+    modelo: SUPER
+    esforco: medium
     capacidade: texto
     timeout: 900
     max_tokens: 12000
