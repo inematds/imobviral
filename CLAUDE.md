@@ -2,6 +2,7 @@
 
 Conta/autor: `inematds <inematds@gmail.com>`, repo `inematds/imobviral`. Fluxo e comandos: README.md. Base de cada edição: `edicoes/<ed>/base.md`. Clone do `~/projetos/advviral` (12/12/2026); irmãos no mesmo motor: finviral, saudeviral, contaviral, futviral.
 
+- **Canal desde 29/12/2026 (Nei): lives12** (antes lives1), pela fila do x3 (`radar-viral/radar.json`). Vale sobre as notas de canal abaixo.
 - Criado em 12/12/2026 a pedido do Nei: "crie um projeto novo chamado imobviral usando o advviral como referência e estilo … as fontes serão estas, valide para mim … crie um vídeo e me mande no v3, depois vamos publicar no portal e no inema.vibe, também vamos colocar no lives1".
 - **Público: corretores de imóveis e donos ou gestores de imobiliária** (não é o consumidor nem o investidor).
 - Canal: **lives1 (INEMA TDS)**, pelo Radar Viral (`radar.json`, `fila_x3: lives1`) e fila do x3. Vídeo, fontes e timer das 07:00 aprovados pelo Nei em 12/12/2026 ("coloque o cron automatico as 7 da manha publicando no lives1 ok aprovado").
