@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "SgZdzmB4-sI",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "6 vídeos por semana: como Cinata dividia imóveis e educação",
+   "data": "2027-01-01",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "6PBVPQL6aIo",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -98,16 +108,6 @@
    "idioma": "pt",
    "titulo": "Muse no Brasil: o que 0 integrações significam para o corretor?",
    "data": "2026-12-16",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Wfelp_ESg5g",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Usados: vendas sobem 5,85% em SP. E o aluguel?",
-   "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
   }
