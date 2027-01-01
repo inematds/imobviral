@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "6PBVPQL6aIo",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Minha Casa, Minha Vida já é 58,6% dos lançamentos: a semana explicada",
+   "data": "2027-01-01",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "U8tmskpNPGk",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -98,16 +108,6 @@
    "idioma": "pt",
    "titulo": "Usados: vendas sobem 5,85% em SP. E o aluguel?",
    "data": "2026-12-15",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "IyYdTEjWFqQ",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Mais de 14 mil imóveis de aluguel: como a carteira vira venda?",
-   "data": "2026-12-14",
    "canal": "",
    "fonte": "auto"
   }
